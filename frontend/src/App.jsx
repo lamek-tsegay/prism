@@ -1,3 +1,4 @@
+// Prism — emotion detection + Spotify recommendations
 import { useEffect, useRef, useState, useCallback } from 'react'
 import * as faceapi from '@vladmandic/face-api'
 import * as Tone from 'tone'
